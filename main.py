@@ -26,6 +26,8 @@ def build_line() -> str:
     assert line.endswith(".") and line.count(".") == 1
     # The fridge narrates its own contents; the sting stays last.
     assert "in me" in line and line.endswith("someone else in May.")
+    # Deliverable in one breath: a profile line, not a paragraph.
+    assert len(line.split()) <= 30, "entry must stay one breath"
     return line
 
 
