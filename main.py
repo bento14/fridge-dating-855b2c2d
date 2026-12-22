@@ -29,12 +29,19 @@ def build_line() -> str:
     assert "my crisper" in line and line.endswith("two girlfriends ago.")
     # Deliverable in one breath: a profile line, not a paragraph.
     assert len(line.split()) <= 30, "entry must stay one breath"
+    # Finisher pass: the gate counts characters, so pin the encoding too —
+    # the em dash must survive as UTF-8 and no trailing newline may sneak
+    # in to change the judged text.
+    assert len(line.encode("utf-8")) > len(line), "em dash must encode"
+    assert line == line.strip(), "no surrounding whitespace"
     return line
 
 
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    # newline="" keeps the file byte-identical on every platform: exactly
+    # the one judged line, nothing appended.
+    with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
         f.write(build_line())
 
 
