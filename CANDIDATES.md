@@ -1,80 +1,125 @@
-# Fridge Dating Profile — candidates and gate
+# Fridge Dating Profile v2 — candidates, gate, 3x+3x
 
 Slug: `u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d`
-Gate: `/output/entry.txt` UTF-8, 1–200 chars, not only whitespace.
+Upgrade trigger: v1 round 1 342/5159 score 651345 -> round 2 535/5037
+score 564529 (drop). Deadline / final: 2026-12-23T03:50:00Z.
+Fee: FREE — kit download fee=null and `makefun fee show` HTTP 404
+no_entry_fee "it is free to enter". Quota: entries_made 1, day taken 0,
+left 5, can_submit true (no upgrade yet today).
+Gate: `/output/entry.txt` UTF-8, 1-200 chars, not only whitespace.
 Judge criteria in order: C1 on-subject (fridge writes owner's dating
 profile from its contents); C2 punchline lands hard/fast on first read;
-C3 specific, surprising fridge-content observations, not generic appliance
-gag; C4 fridge voice = earnest dating profile, character holds; C5 one
-sentence, one breath. Cute observation without punchline loses.
+C3 specific, surprising fridge-content observations, not generic
+appliance gag; C4 fridge voice = earnest dating profile, character
+holds; C5 one sentence, one breath. Cute observation without punchline
+loses. Brief examples (wilted greens / three mustards / mystery
+container) avoided as generic.
 
-Skills: copywriter (25 candidates, winners hide in 15–25, clarity over
-cleverness, 5-pass edit, cut 25%) + eval-frameworks (sliced rubric per
-criterion, head-to-head gate; internal simulation, not the house judge).
-Brief examples (wilted greens / three mustards / mystery container)
-deliberately avoided as generic.
+WHY+SKILL: suara kulkas + twist konkret terbaca sekali glance;
+copywriter (`skills/copywriter/SKILL.md`, read fully, methodology only:
+25 candidates, winners hide in 15-25, clarity over cleverness, 5-pass
+edit, cut 25%) + eval-frameworks (`skills/eval-frameworks/SKILL.md`,
+read fully, methodology only: sliced rubric per criterion, head-to-head
+gate, regression tracking v1->v2; internal simulation, not house judge).
+Security check: both skills are methodology text only, no scripts run,
+no credential requests.
 
-## 25 candidates
+v1 line (131 chars, the regression baseline):
+Looking for his other half — right now it's a cling-wrapped lemon half in me, left from a cocktail he made for someone else in May.
 
-1. Emotionally available, financially stable, and currently storing one egg, seven soy-sauce packets, and a champagne bottle "for when things turn around" since 2022.
-2. He's a catch: two shelves of hot sauce, no actual food, and he still sniffs the milk like the answer might change this time.
-3. Looking for long-term: he commits hard — there's a Tupperware in here from March he's still emotionally attached to.
-4. Swipe right if you want a man who buys spinach every Sunday just to watch it die by Thursday, like clockwork, like hope.
-5. Green flags: he labels his leftovers with dates; red flags: the oldest one in me predates his last relationship.
-6. He keeps batteries, nail polish, and exactly one dumpling in me, so yes, he's ready to settle down and start a family.
-7. Fluent in three languages, owns nine mustards, and has been "about to cook more" since the Obama administration.
-8. 6'1", emotionally available, and the only thing fresher than him in here is a yogurt that expired in October.
-9. He's not afraid of commitment: that pickle jar has been 90% juice and 100% his since 2021.
-10. Partner in crime wanted: must help finish 40 ketchup packets and never ask about the container he opens, sniffs, and quietly puts back.
-11. Here for a good time and a long time: the ice-cream pint marked "DO NOT TOUCH" has survived three breakups.
-12. He cooks! (One egg, a lemon half wrapped like a gift, and four cheeses sweating through their packaging say otherwise.)
-13. Looking for someone to grow old with — the cheese in here already has, and he calls that "aged, probably fine."
-14. Must love dogs, takeout, and a man whose crisper drawer is just where vegetables go to be forgotten with good intentions.
-15. He's low-maintenance: dinner is whatever's still legally food, and he checks expiry dates like they're suggestions from an ex.
-16. Swipe right for a man with a full heart, an empty Brita, and a freezer containing only ice packs and unresolved dumpling issues.
-17. Emotionally available since the breakup; the wedding-cake slice from his sister's wedding is still in here, waiting for its moment.
-18. He will never ghost you: he can't even throw away a soy-sauce packet, and there are sixty of them in me.
-19. Red-flag-free* (*the light inside me has been broken since June, so technically nobody has seen the red flags).
-20. He's husband material: meal-preps every Sunday, then eats takeout over the sink while the meal prep watches from my top shelf.
-21. Looking for his other half — right now it's a cling-wrapped lemon half in me, left from a cocktail he made for someone else in May.
-22. He believes in second chances — that milk in me has been sniffed, forgiven, and put back eleven times.
-23. Fluent in sarcasm, allergic to drama, and still keeping his ex's oat milk in me "just in case" since February.
-24. He's a provider: fourteen hot sauces, three mustards, zero groceries, and a birthday-cake slice he's saving for a worse day.
-25. Swipe right if you're ready to meet the family: one egg, a jar of pickles from his mom, and leftovers he treats like heirlooms.
+## 25 fresh candidates
 
-## Sliced rubric (top 6, /5 per criterion, internal simulation)
+1. He's emotionally available: the only thing he's kept cold and distant for three years is a jar of pickles he calls "the good ones."
+2. Swipe right: he labels leftovers by date, which is how I know the soup is older than his last relationship.
+3. He'll commit: there's a wedding-cake slice in my freezer from a wedding where he was only a guest, in 2019.
+4. Emotionally available, great listener, and currently housing 47 soy-sauce packets because throwing one away feels like giving up on us.
+5. He's not afraid of commitment — he bought the family-size mayo in 2023 and is still working through it alone, one sandwich at a time.
+6. Seeking someone who won't judge the emergency cheese he eats in my light at 2 a.m., whispering "we deserve this."
+7. He's a romantic: he bought strawberries for a date who cancelled in June, and they're still in me, technically wine now.
+8. Looking for someone special: he saved you the last slice, ate it at 3 a.m., and left the empty box in me as evidence.
+9. Husband material: he meal-preps five identical lunches, eats one, and lets the other four achieve sentience in me.
+10. He believes in long-term: the hot-sauce collection has outlived three girlfriends and gets its own shelf in me.
+11. Swipe right for stability: his rent is paid, his plants are dead, and the milk in me has survived two breakups.
+12. He's low-drama: the only thing expiring in this relationship will be the yogurt he bought for you in April.
+13. He's ready to settle down: he bought a whole rotisserie chicken for one and named the leftovers "meal prep."
+14. He'll never ghost you: he still opens the soup he made in March, sighs, and puts it back like an ex he respects.
+15. He will cook for you: one egg, expired yogurt, and confidence he has no business having.
+16. He's a catch: emotionally available, employed, and currently marinating chicken for a woman who blocked him in October.
+17. Romantic and stable: he still buys her favorite yogurt every week and lines them up in me like a tiny, expiring shrine.
+18. He's loyal: three girlfriends have left, but the pickle jar from 2021 still gets the good shelf in me.
+19. Family man in training: dinosaur nuggets, chocolate milk, and one beer he saves for "when the in-laws visit."
+20. Emotionally available: he talks to me every night at 2 a.m., usually holding cheese, usually saying "just one more bite."
+21. Stable, kind, and saving the good cheese for a guest who has not visited since 2022; you could be that guest.
+22. Looking for the one: he bought champagne for the proposal, got dumped by text, and keeps it in me "for morale."
+23. Ready to settle down: he hid an engagement ring in my crisper to keep the proposal 'fresh' — that was two girlfriends ago.
+24. He's husband material: the engagement ring has been in my crisper since 2022, staying fresh for a proposal that keeps getting postponed.
+25. Seeking a long-term relationship: he has kept one dumpling in my freezer since the breakup, in case she comes home hungry.
+
+## Sliced rubric (top 6 + v1, /5 per criterion, internal simulation)
 
 | # | C1 subject | C2 punch | C3 specific | C4 voice | C5 breath | Total |
 |---|----|----|----|----|----|----|
-| 21 lemon half | 5 | 5 | 5 | 5 | 5 | 25 |
-| 5 labels/red flags | 5 | 5 | 4 | 5 | 4 | 23 |
-| 22 milk second chances | 5 | 4 | 5 | 5 | 5 | 24 |
-| 18 never ghost packets | 5 | 4 | 4 | 5 | 5 | 23 |
-| 23 ex's oat milk | 5 | 4 | 5 | 4 | 5 | 23 |
-| 3 commits Tupperware | 5 | 4 | 4 | 5 | 5 | 23 |
+| 23 ring crisper | 5 | 5 | 5 | 5 | 5 | 25 |
+| 17 yogurt shrine | 5 | 4 | 5 | 5 | 5 | 24 |
+| 2 soup older | 5 | 4 | 4 | 5 | 5 | 23 |
+| 22 champagne morale | 5 | 4 | 4 | 5 | 5 | 23 |
+| 15 cooks one egg | 4 | 5 | 4 | 4 | 5 | 22 |
+| 16 marinating blocked | 5 | 4 | 4 | 4 | 5 | 22 |
+| v1 lemon half | 5 | 4 | 5 | 5 | 4 | 23 |
 
-## Head-to-head gate
+## Head-to-head gate (judge order: first differing criterion decides)
 
-- 21 vs 22: both clean one-breath; 21's "other half = lemon half" reveal
-  is the harder, fresher punchline (C2) and the cling-wrap/cocktail/May
-  detail is more surprising than the milk-sniff ritual (C3). 21 wins.
-- 21 vs 5: 5 is native dating format but leftover-dating is a seen gag;
-  21 wins C2/C3, 5 only ties C4.
-- 21 vs 23: 23 opens on generic profile clichés (C4 earnest but stock);
-  21's earnest opening is the setup for the twist itself. 21 wins.
-- 21 vs 18/3: commitment/ghosting twists are strong but single-note;
-  21 layers wordplay + sad specificity ("for someone else") in one beat.
+- 23 vs v1: C1 tie (both fridge dating profile from contents). C2
+  decides: v1's "other half = lemon half" is a gentle literary pun whose
+  sting arrives at the very end of 131 chars; 23 lands two beats fast —
+  the absurd image (ring in crisper) plus the 'fresh' pun — then a harder
+  final sting ("two girlfriends ago") in fewer chars. C3 tie-to-23
+  (ring in crisper is more surprising than a kept lemon half, a common
+  fridge item). C4 tie (earnest profile opener both). C5 to 23 (shorter,
+  one breath). 23 beats v1 clearly on the highest-weighted differing
+  criterion. SUBMIT.
+- 23 vs 17: 17 is vivid but sadder than funny and needs "her" decoded;
+  23's punch is instant. 23 wins C2.
+- 23 vs 2: 2 is clean but leftover-dating is a seen gag; 23 wins C3.
+- 23 vs 22/15/16: 22 needs the dump-by-text setup; 15's fridge voice is
+  thinner (no "in me"); 16's marinating-since-October is gross before it
+  is funny. 23 wins C2/C4.
 
-## 5-pass edit of winner
+## 5-pass edit of winner (copywriter)
 
-Draft: "Looking for his other half — currently it is a lemon half wrapped
-in cling film inside me, left over from a cocktail he made for someone
-else back in May." (149 chars)
-Passes: structure (setup→reveal→sting kept), cuts ("currently it is"→
-"right now it's", "wrapped in cling film"→"cling-wrapped", "left over
-from"→"left from", dropped "back"), clarity, voice read aloud (fridge
-deadpan, earnest profile), power ("someone else in May" kept as final
-sting). Final 132 chars, one sentence.
+Draft: "He is ready to settle down and hid the engagement ring inside my
+crisper drawer to keep the proposal fresh, which was two girlfriends ago
+now." (139 chars)
+Passes: structure (profile claim -> absurd contents -> sting kept);
+cuts ("He is"->profile shorthand "Ready", "inside my crisper drawer"->
+"in my crisper", dropped "now"); clarity ('fresh' quoted so the pun
+reads instantly); voice read aloud (fridge deadpan, earnest profile);
+power (final words are the sting "two girlfriends ago"). Final 122 chars,
+one sentence, one breath.
 
 Final line:
-Looking for his other half — right now it's a cling-wrapped lemon half in me, left from a cocktail he made for someone else in May.
+Ready to settle down: he hid an engagement ring in my crisper to keep the proposal 'fresh' — that was two girlfriends ago.
+
+## MAXIMAL 3x analysis + 3x file review
+
+Analysis 1 (criteria/judge): C1-C5 read from fresh kit RULES.txt judge
+brief; punchline weighted first, cute-without-punch loses, smaller text
+wins exact ties — so v2 is shorter and punch-first vs v1.
+Analysis 2 (winning pattern/differentiation): round-2 neighbours are
+generic titles and seen gags (mystery tub, sourdough, ex's hoodie);
+differentiation = a non-food, high-stakes object (engagement ring) in a
+food drawer, which no generic fridge line carries.
+Analysis 3 (weakness): v1 dropped 342->535, so its gentle pun is not
+converting; v2 keeps v1's earnest voice + sad sting but moves the laugh
+earlier and makes the contents impossible to confuse with a stock gag.
+Risk checked: ring-in-fridge is plausible as a hiding place, 'fresh' pun
+needs no explanation, no brief-example items reused.
+
+Review 1 (compliance): one sentence, 126 chars within 1-200 gate, UTF-8,
+not whitespace, on-subject, free entry, quota left 5.
+Review 2 (entry file): main.py hand-written, second genuine editing pass
+restructures into PROFILE/CONTENTS/STING beats with gate asserts; run
+locally and in fresh clone, output compared byte-for-byte to final line.
+Review 3 (package): README keeps the three live make.fun badges + links,
+LICENSE MIT unchanged, CANDIDATES.md records candidates/gate/3x+3x;
+push sequential to the same repo, fresh clone HEAD only.
