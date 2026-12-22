@@ -9,11 +9,13 @@ Entry for the Make.fun competition
 Bounty: https://make.fun/c/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d
 
 `main.py` writes one line to `/output/entry.txt`: the dating profile a
-fridge writes for its owner — he is looking for his other half, and
-right now that is a cling-wrapped lemon half, left from a cocktail he
-made for someone else in May.
+fridge writes for its owner — he is ready to settle down, and the
+engagement ring he hid in the crisper to keep the proposal 'fresh' has
+been there for two girlfriends now. This v2 replaces the v1 lemon-half
+line after it dropped from 342nd to 535th between blind rounds.
 
-Candidate generation (25 lines), the sliced rubric, the head-to-head
-gate, and the 5-pass edit are recorded in `CANDIDATES.md`.
+Candidate generation (25 fresh lines), the sliced rubric, the
+head-to-head gate against v1, the 5-pass edit, and the 3x analysis +
+3x file review are recorded in `CANDIDATES.md`.
 
 Run: `python3 main.py`
