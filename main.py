@@ -1,31 +1,32 @@
 #!/usr/bin/env python3
 """Your fridge writes your dating profile, written to /output/entry.txt.
 
-Second pass: the line is assembled from its three beats so each can be
-checked against the judge brief on its own — the earnest dating-profile
-setup (criteria 1 and 4), the reveal that the "other half" is literal
-fridge contents, cling-wrapped and kept in the narrator (criteria 2
-and 3), and the quiet sting that it was left from a cocktail made for
-someone else, months ago (criterion 2). One sentence, one breath
-(criterion 5).
+Second pass (v2 upgrade after v1 dropped 342 -> 535): the line is
+assembled from its three beats so each can be checked against the judge
+brief on its own — the earnest dating-profile claim (criteria 1 and 4),
+the surprising contents, an engagement ring hidden in the crisper so
+the proposal stays 'fresh' (criteria 2 and 3, the laugh moved earlier
+than v1's lemon-half pun), and the sting that this was two girlfriends
+ago (criterion 2). One sentence, one breath (criterion 5), and shorter
+than v1 because the smaller text wins an exact tie.
 """
 
 import os
 
-SETUP = "Looking for his other half"
-REVEAL = "right now it's a cling-wrapped lemon half in me"
-STING = "left from a cocktail he made for someone else in May"
+PROFILE = "Ready to settle down"
+CONTENTS = "he hid an engagement ring in my crisper to keep the proposal 'fresh'"
+STING = "that was two girlfriends ago"
 
 
 def build_line() -> str:
-    line = f"{SETUP} — {REVEAL}, {STING}."
+    line = f"{PROFILE}: {CONTENTS} — {STING}."
     # Gate: UTF-8 text of 1 to 200 characters, not only whitespace.
     assert 1 <= len(line) <= 200, f"entry is {len(line)} chars"
     assert line.strip(), "entry must not be only whitespace"
     # One sentence: a single terminal period, no internal sentence break.
     assert line.endswith(".") and line.count(".") == 1
     # The fridge narrates its own contents; the sting stays last.
-    assert "in me" in line and line.endswith("someone else in May.")
+    assert "my crisper" in line and line.endswith("two girlfriends ago.")
     # Deliverable in one breath: a profile line, not a paragraph.
     assert len(line.split()) <= 30, "entry must stay one breath"
     return line
